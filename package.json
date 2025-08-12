@@ -1,0 +1,29 @@
+{
+  "name": "johanan_blackjack",
+  "version": "1.0.0",
+  "description": "Blackjack desktop game using Electron and TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && electron dist/main.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "electron",
+    "typescript",
+    "blackjack",
+    "desktop",
+    "game"
+  ],
+  "author": "Ran Yohanan",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/prompt-sync": "^4.2.3",
+    "electron": "^36.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
